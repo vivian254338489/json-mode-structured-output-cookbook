@@ -1,0 +1,29 @@
+{
+  "name": "json-mode-structured-output-cookbook",
+  "version": "0.1.0",
+  "description": "Provider-neutral JSON mode and structured outputs cookbook for OpenAI-compatible gateways.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.js",
+    "scan:secrets": "node scripts/scan-secrets.js"
+  },
+  "keywords": [
+    "json-mode",
+    "structured-outputs",
+    "openai-compatible",
+    "schemas",
+    "llm"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vivian254338489/json-mode-structured-output-cookbook.git"
+  },
+  "homepage": "https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=json_mode_structured_output_cookbook",
+  "bugs": {
+    "url": "https://github.com/vivian254338489/json-mode-structured-output-cookbook/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
